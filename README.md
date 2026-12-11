@@ -141,7 +141,8 @@ The expected functionality includes:
 
 ### Stopwatch Simulation
 
-*Insert stopwatch simulation screenshot here.*
+<img width="476" height="233" alt="image" src="https://github.com/user-attachments/assets/9fe76273-6da5-4895-b37e-3e95433e3142" />
+
 
 ---
 
